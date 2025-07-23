@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=alurelove&label=Profile%20views&color=0e75b6&style=flat" alt="alurelove" /> </p>
 
-- 🔭 I’m currently working on backend systems with **Golang + AI Agents**
+- 🔭 I’m currently working on backend systems with **AI Agents**
   
 - 🌱 Exploring **LLM**, especially **MCP** and **RAG** architectures
   
