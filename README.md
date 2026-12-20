@@ -1,6 +1,8 @@
 # Jethro Liu
 
-I’m a full-stack engineer based in Tokyo.
+I’m a full-stack engineer based in Tokyo with a background in native iOS development. I work with Swift and SwiftUI, and I build developer tools.
+
+I like turning questions like “How fast was that badminton smash?” and “Does that source actually support the AI’s answer?” into software.
 
 ## Selected projects
 
